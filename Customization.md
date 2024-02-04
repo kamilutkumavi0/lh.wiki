@@ -187,3 +187,7 @@ File Type is a structure that have name, symbol, color, font, track sections.
 ## Name
 Name variable is string that contains name of the extensions name
 ## Symbol 
+Symbol is the char that printed out before file name.
+## Color
+## Font
+## Track
